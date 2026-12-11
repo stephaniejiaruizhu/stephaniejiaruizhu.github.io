@@ -36,15 +36,11 @@ function About() {
           </h3>
           <p className={aboutStyles.aboutIntroSubtext}>
             {" "}
-            I make data visualizations, interactive graphics and dashboards at
-            PitchBook. I'm also a graduate student at UC Berkeley studying
-            information and data science. Before that I was a designer and
-            developer at San Francisco Chronicle working on digital news
-            products and interactive stories. My work there has been recognized
-            by the Online News Association, Society for News Design and Pulitzer
-            Center. I’ve also designed for The Boston Globe and CalMatters. Once
-            upon a time, I studied journalism, computer science and design at
-            Northwestern University. <br />
+            I'm a digital designer and developer at The Boston Globe where I
+            work on interactive experiences and visual storytelling. I'm also a
+            graduate student at UC Berkeley studying information and data
+            science. Once upon a time, I studied journalism, computer science
+            and design at Northwestern University. <br />
             <br /> Like every person with a journalism background ever, I tell
             people I love telling stories. But more specifically, I want to
             combine research and analysis skills I learned from journalism with

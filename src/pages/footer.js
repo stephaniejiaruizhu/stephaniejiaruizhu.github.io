@@ -46,7 +46,7 @@ function Footer() {
           <FontAwesomeIcon icon={faHeart} />
         </span>{" "}
         in React. <br />
-        [Last updated November 2026]
+        [Last updated December 2026]
       </div>
     </div>
   );
